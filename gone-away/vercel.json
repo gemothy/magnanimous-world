@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/goneaway", "destination": "/goneaway/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/goneaway/", "destination": "https://goneaway.vercel.app/" },
+    { "source": "/goneaway/:path*", "destination": "https://goneaway.vercel.app/:path*" }
+  ]
+}
